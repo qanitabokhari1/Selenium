@@ -154,4 +154,3 @@ The BDD flow uses `features/dove_add_to_cart.feature` with steps in `step_defini
 
 Open the HTML file(s) in a browser after a run.
 
-"# Selenium" 
